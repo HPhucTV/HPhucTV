@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" role="img" aria-label="HPhucTV Top Languages">
+  <title>HPhucTV — Most Used Languages</title>
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="0" y="0" width="300" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" rx="6" height="194" width="349" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="25" y="36" fill="#ff5c5c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Most Used Languages</text>
+
+  <!-- Stacked Language Progress Bar -->
+  <g transform="translate(25, 56)" clip-path="url(#langBarClip)">
+    <rect x="0" y="0" width="300" height="10" fill="#21262d"/>
+    <rect x="0" y="0" width="159" height="10" fill="#3178c6"/>
+    <rect x="159" y="0" width="84" height="10" fill="#3572A5"/>
+    <rect x="243" y="0" width="54" height="10" fill="#00B4AB"/>
+    <rect x="297" y="0" width="3" height="10" fill="#e34c26"/>
+  </g>
+
+  <!-- Legend -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">
+    <circle cx="31" cy="94" r="5" fill="#3178c6"/>
+    <text x="44" y="98">TypeScript <tspan fill="#8b949e">53.0%</tspan></text>
+
+    <circle cx="195" cy="94" r="5" fill="#3572A5"/>
+    <text x="208" y="98">Python <tspan fill="#8b949e">28.0%</tspan></text>
+
+    <circle cx="31" cy="124" r="5" fill="#00B4AB"/>
+    <text x="44" y="128">Dart <tspan fill="#8b949e">18.0%</tspan></text>
+
+    <circle cx="195" cy="124" r="5" fill="#e34c26"/>
+    <text x="208" y="128">HTML/CSS <tspan fill="#8b949e">1.0%</tspan></text>
+  </g>
+  <text x="25" y="179" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Auto-refreshed daily by GitHub Actions</text>
+</svg>

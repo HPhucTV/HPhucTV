@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="840" height="210" role="img" aria-label="HPhucTV Full-Stack Developer Banner">
+  <title>HPhucTV — Full-Stack Developer Banner</title>
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="840" height="210" rx="12"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#221018"/>
+    </linearGradient>
+    <linearGradient id="slashGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ff5c5c"/>
+    </linearGradient>
+    <linearGradient id="bladeGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="65%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#ff5c5c"/>
+    </linearGradient>
+    <pattern id="gridPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1f2937" stroke-width="0.8"/>
+    </pattern>
+    <style>
+      .blink-cursor { animation: blink 1s step-end infinite; }
+      .pulse-visor { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .blink-cursor, .pulse-visor { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="840" height="210" rx="12" fill="url(#bgGrad)"/>
+    <rect width="840" height="210" rx="12" fill="url(#gridPat)" opacity="0.55"/>
+
+    <polygon points="575,1 839,1 839,209 485,209" fill="#161b22" opacity="0.55"/>
+    <line x1="575" y1="1" x2="485" y2="209" stroke="url(#slashGrad)" stroke-width="2.5"/>
+
+    <!-- Left Accent Bar -->
+    <rect x="1.5" y="16" width="4" height="178" rx="2" fill="#ff5c5c"/>
+  </g>
+  <rect x="0.75" y="0.75" width="838.5" height="208.5" rx="11.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Mech Penguin Emblem -->
+  <g transform="translate(658, 33)">
+    <circle cx="65" cy="72" r="58" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <circle cx="65" cy="72" r="51" fill="none" stroke="#ff5c5c" stroke-width="1.5" stroke-dasharray="10 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 65 72" to="360 65 72" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Body -->
+    <ellipse cx="62" cy="77" rx="28" ry="34" fill="#1f2937" stroke="#58a6ff" stroke-width="1.5"/>
+    <ellipse cx="62" cy="85" rx="19" ry="23" fill="#e6edf3"/>
+    <!-- Flippers -->
+    <ellipse cx="34" cy="80" rx="6" ry="15" transform="rotate(14 34 80)" fill="#1f2937" stroke="#58a6ff" stroke-width="1"/>
+    <ellipse cx="90" cy="80" rx="6" ry="15" transform="rotate(-14 90 80)" fill="#1f2937" stroke="#58a6ff" stroke-width="1"/>
+    <!-- Cyber Visor -->
+    <rect x="44" y="54" width="36" height="11" rx="5.5" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"/>
+    <rect class="pulse-visor" x="49" y="57.5" width="11" height="4" rx="2" fill="#58a6ff"/>
+    <rect class="pulse-visor" x="64" y="57.5" width="11" height="4" rx="2" fill="#ff5c5c"/>
+    <!-- Beak & Feet -->
+    <polygon points="57,69 67,69 62,75" fill="#f59e0b"/>
+    <ellipse cx="52" cy="111" rx="7" ry="3.5" fill="#f59e0b"/>
+    <ellipse cx="72" cy="111" rx="7" ry="3.5" fill="#f59e0b"/>
+    <!-- Cyber Blade -->
+    <path d="M90,74 L115,21 L120,28 L97,79 Z" fill="url(#bladeGrad)" stroke="#ff5c5c" stroke-width="1.5"/>
+    <rect x="86" y="75" width="9" height="14" rx="2" transform="rotate(22 90 82)" fill="#ff5c5c"/>
+  </g>
+
+  <!-- Status Badge -->
+  <rect x="34" y="28" width="148" height="22" rx="11" fill="#2a1216" stroke="#ff5c5c" stroke-width="1"/>
+  <circle cx="48" cy="39" r="3.5" fill="#ff5c5c"/>
+  <text x="59" y="43" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">SYS.ONLINE // PRO</text>
+
+  <!-- Name & Role -->
+  <text x="34" y="90" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="0.5">TRẦN HOÀNG PHÚC</text>
+  <text x="34" y="118" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700">@HPhucTV  //  FULL-STACK DEVELOPER</text>
+
+  <rect x="34" y="135" width="430" height="2" fill="url(#slashGrad)" opacity="0.85"/>
+
+  <!-- Stack Line & Motto -->
+  <text x="34" y="162" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">&gt; Next.js &#183; TypeScript &#183; FastAPI &#183; Flutter &#183; AI Builder<tspan class="blink-cursor" fill="#ff5c5c">_</tspan></text>
+  <text x="34" y="185" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">"Code clean. Ship fast. Don't touch my production."</text>
+</svg>

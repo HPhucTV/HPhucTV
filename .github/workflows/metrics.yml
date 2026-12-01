@@ -1,0 +1,49 @@
+name: Update GitHub Metrics Cards
+
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0d1117&title_color=ff5c5c&icon_color=58a6ff&text_color=c9d1d9&border_color=30363d&ring_color=58a6ff
+          path: assets/github-stats.svg
+          token: ${{ secrets.GH_METRICS_PAT || secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&bg_color=0d1117&title_color=ff5c5c&text_color=c9d1d9&border_color=30363d
+          path: assets/top-langs.svg
+          token: ${{ secrets.GH_METRICS_PAT || secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Commit updated SVG cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/top-langs.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GitHub metrics SVGs"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
